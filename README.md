@@ -6,6 +6,10 @@ Aplikasi Android untuk mencatat uang masuk, keluar, dan pindah antar kantong: re
 
 **Flutter · Dart · Firebase Auth · Cloud Firestore · Crashlytics**
 
+[![Versi terbaru](https://img.shields.io/github/v/release/Pyuuu-dev/dompetku?label=versi&color=0F766E)](https://github.com/Pyuuu-dev/dompetku/releases/latest)
+
+### [⬇ Unduh APK terbaru](https://github.com/Pyuuu-dev/dompetku/releases/latest/download/DompetKu.apk)
+
 > Repo ini berisi penjelasan proyek dan potongan kode pilihan. Kode lengkapnya ada di repo private dan bisa saya tunjukkan atas permintaan.
 
 | Beranda | Catat | Riwayat | Ringkasan |
@@ -21,6 +25,14 @@ Aplikasi Android untuk mencatat uang masuk, keluar, dan pindah antar kantong: re
 - Kunci PIN dan sidik jari, serta pengingat harian.
 - Tema terang dan gelap, enam warna, dan foto latar sendiri yang warnanya diikuti aplikasi.
 - Pemberitahuan saat ada versi baru.
+
+## Cara pasang
+
+1. Unduh APK di atas lewat HP Android 7.0 ke atas, 64-bit (arm64).
+2. Buka filenya. Kalau diminta, izinkan pemasangan dari browser atau File Manager.
+3. Tekan **Instal**. Untuk memperbarui, pasang di atas versi lama; catatan tetap ada.
+
+Saat pertama dibuka, aplikasi perlu internet sekali. Bisa dicoba sebagai tamu tanpa mendaftar.
 
 ## Tantangan teknis
 
@@ -71,6 +83,6 @@ Warna aplikasi diambil dari foto latar. Di antara foto dan tulisan ada lapisan w
 
 ## Status
 
-Versi 1.0.2, dibagikan sebagai APK ke kalangan terbatas.
+Dibagikan sebagai APK lewat [halaman rilis](https://github.com/Pyuuu-dev/dompetku/releases). Belum tersedia di Play Store.
 
 Dikembangkan oleh [Pyuuu-dev](https://github.com/Pyuuu-dev). © 2027 Pyuuu-dev. Semua hak dilindungi.
